@@ -1,0 +1,21 @@
+<%- include('./layout/head.ejs') %>
+</head>
+<body>
+  <%- include('./layout/navigation.ejs') %>
+
+  <div class="container body-container">
+    <main>
+      <h2 class="page-title mb-4">Recommendations</h2>
+
+      <div class="card shadow-sm p-4 mb-4">
+        <h5 class="mb-3">Welcome <span class="text-primary"><%= employeeName %></span></h5>
+        <p class="text-muted">Here are some personalized recommendations 🚀</p>
+      </div>
+
+      <div class="recommendations">
+        <%- recommendationsHtml %> <!-- Render Markdown as HTML -->
+      </div>
+    </main>
+  </div>
+
+  <%- include('./layout/end.ejs') %>

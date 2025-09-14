@@ -1,0 +1,22 @@
+
+<% baseUrl = process.env.BASE_URL %>
+<footer>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-4">
+          <img src="<%= baseUrl %>/images/Link_logo_vertical_color_light_RGB.svg" style="width: 85px;" alt="">
+        </div>
+        <div class="col-md-8 copyrights">
+          <p>Copyright <%= new Date().getFullYear() %> All rights reserved</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+<script src="https://cdn.socket.io/3.1.3/socket.io.min.js" integrity="sha384-cPwlPLvBTa3sKAgddT6krw0cJat7egBga3DJepJyrLl4Q9/5WLra3rrnMcyTyOnh" crossorigin="anonymous"></script>
+<script src="<%= baseUrl %>/js/main.js"></script>
+<script src="<%= baseUrl %>/js/files.js"></script>
+</body>
+
+</html>

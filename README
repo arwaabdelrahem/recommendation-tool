@@ -1,0 +1,88 @@
+# Recommendation System
+
+A Node.js and TypeScript-powered web application for generating personalized career recommendations for employees, leveraging OpenAI and Pinecone for embeddings and GPT-based suggestions.
+
+## Features
+
+- **Personalized Recommendations:** Suggests courses, certifications, mentors, and projects based on employee profiles.
+- **OpenAI Integration:** Uses Azure OpenAI for embeddings and GPT-4o for generating recommendations.
+- **Pinecone Vector Database:** Stores and queries employee embeddings for relevant context.
+- **Modern UI:** EJS templating with Bootstrap styling.
+- **Chrome Extension:** [my-extension](my-extension/) folder contains a Chrome extension for fetching employee data from Linkawy360.
+
+## Project Structure
+
+```
+.env
+package.json
+tsconfig.json
+src/
+  app.ts
+  career-recommendation.ts
+  middlewares/
+    error-handler.ts
+  public/
+    css/
+    images/
+    js/
+  views/
+    error.ejs
+    index.ejs
+    layout/
+my-extension/
+  manifest.json
+  popup.html
+  popup.js
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+- Azure OpenAI and Pinecone API keys
+
+### Installation
+
+1. **Clone the repository:**
+
+   ```sh
+   git clone <repo-url>
+   cd recommendation-system
+   ```
+
+2. **Install dependencies:**
+
+   ```sh
+   npm install
+   ```
+
+3. **Configure environment variables:**
+
+   - Copy `.env.example` to `.env` and fill in your API keys and endpoints.
+
+4. **Start the server:**
+   ```sh
+   npm start
+   ```
+   The app will run at [http://localhost:3000](http://localhost:3000).
+
+### Development
+
+- Use `nodemon src/app.ts` for hot-reloading during development.
+- Source code is in [src/](src/).
+
+### Chrome Extension
+
+- The extension in [my-extension/](my-extension/) can be loaded as an unpacked extension in Chrome for enhanced integration.
+
+## API Endpoints
+
+- `POST /recommend` — Accepts an employee profile and generates recommendations.
+- `GET /` — Displays the latest recommendations for the last processed employee.
+
+## Customization
+
+- UI templates are in [src/views/](src/views/).
+- Static assets are in [src/public/](src/public/).
